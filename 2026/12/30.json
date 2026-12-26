@@ -1,7 +1,13 @@
 {
  "22": {
   "bet-shaan": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T22:00:00Z",
+    "Temp": 12.8,
+    "RelHum": 86,
+    "WindSpeed": 5.5,
+    "WindDir": 173
+   },
    "noaa": {
     "Time": "2026-12-29T22:00:00Z",
     "Pressure": [
@@ -80,7 +86,13 @@
    "uwyo": null
   },
   "megido": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T22:00:00Z",
+    "Temp": 10.9,
+    "RelHum": 94,
+    "WindSpeed": 0.8,
+    "WindDir": 224
+   },
    "noaa": {
     "Time": "2026-12-29T22:00:00Z",
     "Pressure": [
@@ -159,7 +171,13 @@
    "uwyo": null
   },
   "sde-teiman": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T22:00:00Z",
+    "Temp": 10.5,
+    "RelHum": 88,
+    "WindSpeed": 2.3,
+    "WindDir": 210
+   },
    "noaa": {
     "Time": "2026-12-29T22:00:00Z",
     "Pressure": [
@@ -238,7 +256,13 @@
    "uwyo": null
   },
   "zefat": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T22:00:00Z",
+    "Temp": 7.2,
+    "RelHum": 94,
+    "WindSpeed": 3.7,
+    "WindDir": 238
+   },
    "noaa": {
     "Time": "2026-12-29T22:00:00Z",
     "Pressure": [
@@ -319,7 +343,13 @@
  },
  "23": {
   "bet-shaan": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T23:00:00Z",
+    "Temp": 12.6,
+    "RelHum": 85,
+    "WindSpeed": 4.4,
+    "WindDir": 177
+   },
    "noaa": {
     "Time": "2026-12-29T23:00:00Z",
     "Pressure": [
@@ -398,7 +428,13 @@
    "uwyo": null
   },
   "megido": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T23:00:00Z",
+    "Temp": 10.8,
+    "RelHum": 95,
+    "WindSpeed": 1.2,
+    "WindDir": 237
+   },
    "noaa": {
     "Time": "2026-12-29T23:00:00Z",
     "Pressure": [
@@ -477,7 +513,13 @@
    "uwyo": null
   },
   "sde-teiman": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T23:00:00Z",
+    "Temp": 10.8,
+    "RelHum": 84,
+    "WindSpeed": 2.2,
+    "WindDir": 215
+   },
    "noaa": {
     "Time": "2026-12-29T23:00:00Z",
     "Pressure": [
@@ -556,7 +598,13 @@
    "uwyo": null
   },
   "zefat": {
-   "ims": null,
+   "ims": {
+    "Time": "2026-12-29T23:00:00Z",
+    "Temp": 7.1,
+    "RelHum": 94,
+    "WindSpeed": 4.1,
+    "WindDir": 245
+   },
    "noaa": {
     "Time": "2026-12-29T23:00:00Z",
     "Pressure": [
