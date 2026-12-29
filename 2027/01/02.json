@@ -1,7 +1,59 @@
 {
+ "0": {
+  "bet-shaan": {
+   "ims": {
+    "Time": "2027-01-02T00:00:00Z",
+    "Temp": 8.2,
+    "RelHum": 92,
+    "WindSpeed": 1.4,
+    "WindDir": 7
+   },
+   "noaa": null,
+   "uwyo": null
+  },
+  "megido": {
+   "ims": {
+    "Time": "2027-01-02T00:00:00Z",
+    "Temp": 8.1,
+    "RelHum": 87,
+    "WindSpeed": 1.8,
+    "WindDir": 70
+   },
+   "noaa": null,
+   "uwyo": null
+  },
+  "sde-teiman": {
+   "ims": {
+    "Time": "2027-01-02T00:00:00Z",
+    "Temp": 7,
+    "RelHum": 70,
+    "WindSpeed": 2,
+    "WindDir": 92
+   },
+   "noaa": null,
+   "uwyo": null
+  },
+  "zefat": {
+   "ims": {
+    "Time": "2027-01-02T00:00:00Z",
+    "Temp": 9.1,
+    "RelHum": 44,
+    "WindSpeed": 4.3,
+    "WindDir": 111
+   },
+   "noaa": null,
+   "uwyo": null
+  }
+ },
  "22": {
   "bet-shaan": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T22:00:00Z",
+    "Temp": 9.7,
+    "RelHum": 87,
+    "WindSpeed": 2.5,
+    "WindDir": 11
+   },
    "noaa": {
     "Time": "2027-01-01T22:00:00Z",
     "Pressure": [
@@ -80,7 +132,13 @@
    "uwyo": null
   },
   "megido": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T22:00:00Z",
+    "Temp": 9.3,
+    "RelHum": 86,
+    "WindSpeed": 1.5,
+    "WindDir": 45
+   },
    "noaa": {
     "Time": "2027-01-01T22:00:00Z",
     "Pressure": [
@@ -159,7 +217,13 @@
    "uwyo": null
   },
   "sde-teiman": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T22:00:00Z",
+    "Temp": 7.8,
+    "RelHum": 72,
+    "WindSpeed": 1.8,
+    "WindDir": 91
+   },
    "noaa": {
     "Time": "2027-01-01T22:00:00Z",
     "Pressure": [
@@ -238,7 +302,13 @@
    "uwyo": null
   },
   "zefat": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T22:00:00Z",
+    "Temp": 9.1,
+    "RelHum": 48,
+    "WindSpeed": 2.8,
+    "WindDir": 95
+   },
    "noaa": {
     "Time": "2027-01-01T22:00:00Z",
     "Pressure": [
@@ -319,7 +389,13 @@
  },
  "23": {
   "bet-shaan": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T23:00:00Z",
+    "Temp": 9,
+    "RelHum": 90,
+    "WindSpeed": 1.8,
+    "WindDir": 15
+   },
    "noaa": {
     "Time": "2027-01-01T23:00:00Z",
     "Pressure": [
@@ -398,7 +474,13 @@
    "uwyo": null
   },
   "megido": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T23:00:00Z",
+    "Temp": 8.8,
+    "RelHum": 86,
+    "WindSpeed": 1.6,
+    "WindDir": 62
+   },
    "noaa": {
     "Time": "2027-01-01T23:00:00Z",
     "Pressure": [
@@ -477,7 +559,13 @@
    "uwyo": null
   },
   "sde-teiman": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T23:00:00Z",
+    "Temp": 7.3,
+    "RelHum": 70,
+    "WindSpeed": 1.9,
+    "WindDir": 92
+   },
    "noaa": {
     "Time": "2027-01-01T23:00:00Z",
     "Pressure": [
@@ -556,7 +644,13 @@
    "uwyo": null
   },
   "zefat": {
-   "ims": null,
+   "ims": {
+    "Time": "2027-01-01T23:00:00Z",
+    "Temp": 9.1,
+    "RelHum": 48,
+    "WindSpeed": 3.6,
+    "WindDir": 104
+   },
    "noaa": {
     "Time": "2027-01-01T23:00:00Z",
     "Pressure": [
